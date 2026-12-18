@@ -113,7 +113,7 @@ In practical terms:
 ### 1. Clone and start the project
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/casper100500/dealer-integration-platform.git
 cd dealer-integration-platform
 make up
 ```
